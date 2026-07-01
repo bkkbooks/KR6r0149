@@ -1,0 +1,321 @@
+canonical_identifier: bkk:krp/KR6r0149/v1
+canonical_location: https://kanripo.org/bkk/KR6r0149/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 辯偽錄
+  identifiers:
+    alt_id:
+    - T52n2116
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T52/T52n2116.xml
+    old_id: T52n2116
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0149_000.yaml, hash: 'sha256:7fce3da36f99516bae20c494e598c7c2f3b5775766fcfc97f393f675fe009bff'}
+  - {seq: 1, filename: KR6r0149_001.yaml, hash: 'sha256:11bf069f4706e80aea0658abd02ee2c2f343382b95b8672bfedc378ada0b2ecc'}
+  - {seq: 2, filename: KR6r0149_002.yaml, hash: 'sha256:07535e2676b3df8723c7bcbc089c07eb6aabddf754bf3b61201fc60b360c16f1'}
+  - {seq: 3, filename: KR6r0149_003.yaml, hash: 'sha256:c3436cc9bbb4d148f0da848346caaabab2683897fa6be17550a8c95880c0a020'}
+  - {seq: 4, filename: KR6r0149_004.yaml, hash: 'sha256:c5448b9ee8c5e63030762b2909468dbb468876574582efe834697299983ea437'}
+  - {seq: 5, filename: KR6r0149_005.yaml, hash: 'sha256:b7e52ceb37fa2ec89dad114eb64a56b4813e324776e01af8dd5c4498edf54c30'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0149_000.markers.yaml, hash: 'sha256:74c4b6bce07883a488aa3d23f16e2bcee783edd17d7ba9536fe38199635fd5b9'}
+  - {seq: 1, role: markers, filename: assets/KR6r0149_001.markers.yaml, hash: 'sha256:53ef7f134cba72814ad1b99d64657c42924ada2c6d038b27d5fd19f967e253e1'}
+  - {seq: 2, role: markers, filename: assets/KR6r0149_002.markers.yaml, hash: 'sha256:c6443ebfcb260d2c0d97281bf272ad269c5373339eae00915703b6063705aa6c'}
+  - {seq: 3, role: markers, filename: assets/KR6r0149_003.markers.yaml, hash: 'sha256:ffd7f105439955f930e706e6a31022db254cf1eb0336a891e7ce164347ffef08'}
+  - {seq: 4, role: markers, filename: assets/KR6r0149_004.markers.yaml, hash: 'sha256:8e0381c9e0f3aba1101d98066c34e4b811be07cc45eb521aa7dfd1e591309c11'}
+  - {seq: 5, role: markers, filename: assets/KR6r0149_005.markers.yaml, hash: 'sha256:2130ee65359dbd3c47a3417d5f9fbe43b45b702ad9667bbb336c9bb4263768b9'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0149_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 辯偽錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0149_T_000-mulu-2
+    span:
+    - front
+    - 1059
+    - 1059
+  label: 辯偽錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0149_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6711
+  label: 辯偽錄卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0149_T_001-mulu-1
+    span:
+    - body
+    - 1215
+    - 1215
+  label: 1 妄立天尊偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0149_T_001-mulu-2
+    span:
+    - body
+    - 2262
+    - 2262
+  label: 2 創立劫運年號偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0149_T_001-mulu-3
+    span:
+    - body
+    - 2904
+    - 2904
+  label: 3 開分三界偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0149_T_001-mulu-4
+    span:
+    - body
+    - 3819
+    - 3819
+  label: 4 隨代為帝王師偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0149_T_001-mulu-5
+    span:
+    - body
+    - 5217
+    - 5217
+  label: 5 老子出靈寶三洞偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0149_T_001-mulu-6
+    span:
+    - body
+    - 6188
+    - 6188
+  label: 6 遊化九天偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 12328
+  label: 辯偽錄卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 7 偷佛經教偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-2
+    span:
+    - body
+    - 599
+    - 599
+  label: 8 老君結氣成字偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-3
+    span:
+    - body
+    - 1200
+    - 1200
+  label: 9 周文王時為柱下史偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-4
+    span:
+    - body
+    - 2027
+    - 2027
+  label: 10 前後老君降生不同偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-5
+    span:
+    - body
+    - 3197
+    - 3197
+  label: 11 三番作佛偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-6
+    span:
+    - body
+    - 4075
+    - 4075
+  label: 12 冐名僭聖偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-7
+    span:
+    - body
+    - 5267
+    - 5267
+  label: 13 合氣為道偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-8
+    span:
+    - body
+    - 6358
+    - 6358
+  label: 14 偷佛神化偽
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-9
+    span:
+    - body
+    - 9885
+    - 9885
+  label: 後記
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-10
+    span:
+    - body
+    - 10508
+    - 10508
+  label: 欽奉聖旨禁斷道藏偽經
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0149_T_002-mulu-11
+    span:
+    - body
+    - 10508
+    - 10508
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0149_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 8158
+  label: 辯偽錄卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0149_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6727
+  label: 辯偽錄卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0149_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 7253
+  label: 辯偽錄卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0149_T_005-mulu-1
+    span:
+    - body
+    - 17
+    - 17
+  label: 聖旨焚毀諸路偽道藏經之碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0149_T_005-mulu-2
+    span:
+    - body
+    - 3262
+    - 3262
+  label: 虛鍾受扣集
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0149_T_005-mulu-3
+    span:
+    - body
+    - 3275
+    - 3275
+  label: 如意答石介怪記
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0149_T_005-mulu-4
+    span:
+    - body
+    - 4644
+    - 4644
+  label: 聖旨特建釋迦舍利靈通之塔碑文
+  type: mulu
+  level: 1
+hash: sha256:c9cfdb3b0cc7191861ecf44cc46a30595ada63c02a3fadb1c3dc0163d49f399c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
