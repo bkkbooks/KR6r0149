@@ -21,14 +21,14 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6r0149_000.yaml, hash: 'sha256:e3c1ed392cace3f2d961d6decf2b471e3e62497e313865983077abbc7742a2c4'}
+  - {seq: 0, filename: KR6r0149_000.yaml, hash: 'sha256:71925ad2f56a80a0bb8d5008214c29f7e35752fa81ed67948d4fc994275f17bd'}
   - {seq: 1, filename: KR6r0149_001.yaml, hash: 'sha256:416fed2f9645f9536ee6522dd928221940550d7732075aaa098b210508351659'}
   - {seq: 2, filename: KR6r0149_002.yaml, hash: 'sha256:0115085c392b86af86f1ee7cd7626b6411af8fdf6da56f42ce68f92bfa010b42'}
   - {seq: 3, filename: KR6r0149_003.yaml, hash: 'sha256:52bcb520e8b14e824bf1f5168fe47e2a9e32324865387d30a28144af164bdde9'}
   - {seq: 4, filename: KR6r0149_004.yaml, hash: 'sha256:bebba92dcd1c85059c2ca01c4603fdbe567b457e5180f89d57667533cd3e14ff'}
   - {seq: 5, filename: KR6r0149_005.yaml, hash: 'sha256:5f26ca2ee497d0c77a05d3469309828123829dc2ee4459bf802e8f3276578e8d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0149_000.markers.yaml, hash: 'sha256:23b8759462543656f093284778923c07f11014ef8a8f6cc0388724dc3e319d61'}
+  - {seq: 0, role: markers, filename: assets/KR6r0149_000.markers.yaml, hash: 'sha256:64d382774a70fa5052d9d692f2601fe7d927792dc6a72886c1c0c1e26b0006d1'}
   - {seq: 1, role: markers, filename: assets/KR6r0149_001.markers.yaml, hash: 'sha256:0b084edff1b7e2e9ee7a61270e4a698cc504ecc5593dd6d0a470014310380b48'}
   - {seq: 2, role: markers, filename: assets/KR6r0149_002.markers.yaml, hash: 'sha256:75e78753bec9ddf86f287eddb1c0f6f867ce168d948969415fd49b1d31da9018'}
   - {seq: 3, role: markers, filename: assets/KR6r0149_003.markers.yaml, hash: 'sha256:5b4d96c63288c6420a674945391ad9e80c1fa3f651601f9b091912b6d1c7ff1d'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0149_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 辯偽錄序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0149_T_000-mulu-2
     span:
-    - front
+    - body
     - 1059
     - 1059
   label: 辯偽錄序
@@ -315,7 +315,7 @@ table_of_contents:
   label: 聖旨特建釋迦舍利靈通之塔碑文
   type: mulu
   level: 1
-hash: sha256:604deeca8fef3f2b0a126c7a7bba26fe699cd692caaeb9bd4b3bdb4a54334949
+hash: sha256:f1abc5c35c154a7fc35b53ff6e80597d2728a3001e146e02bac75a352d336180
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

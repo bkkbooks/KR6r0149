@@ -19,14 +19,14 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6r0149_000-T.yaml, hash: 'sha256:fbf2cb1582055a9eca3ec8106ac7a472ce69ce23e234ef06796e984ad04bae3d'}
+  - {seq: 0, filename: KR6r0149_000-T.yaml, hash: 'sha256:0e8ff4ab558865aee4b9a6b1454e3acd027eaf71fc64b74d7f18b890b2775c5d'}
   - {seq: 1, filename: KR6r0149_001-T.yaml, hash: 'sha256:7678cb53b5cb095650a2c27c9be148d41734ccf4bb2ffcc5b1c5548fe2b59f95'}
   - {seq: 2, filename: KR6r0149_002-T.yaml, hash: 'sha256:97a5078574c0d4e652d7160be3a2cd7e2452a3abb45023d6356a84336c8f2950'}
   - {seq: 3, filename: KR6r0149_003-T.yaml, hash: 'sha256:f5da8ca64809c8846815c5ef69d476f98d8a3419057597438d1e9e9299438048'}
   - {seq: 4, filename: KR6r0149_004-T.yaml, hash: 'sha256:f28e2950a04fc9a4fab09ac448da6b9dbfd410e6fec8808e4525ebb5111a79e1'}
   - {seq: 5, filename: KR6r0149_005-T.yaml, hash: 'sha256:e95370a8c04154ac856bc1d76674ad552fc59c0270192db535f95f215fab4bcf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0149_000-T.markers.yaml, hash: 'sha256:b2ff5a2c9eb16e8cac919621364b4936dfb1455d93dac138920037bd05ec87a7'}
+  - {seq: 0, role: markers, filename: assets/KR6r0149_000-T.markers.yaml, hash: 'sha256:46d3191cf21215aff84ea104b9621844bcda2e653df04985e405cf632bd30b3d'}
   - {seq: 1, role: markers, filename: assets/KR6r0149_001-T.markers.yaml, hash: 'sha256:1250e9e2d50cb632e0f484ed78ac07bff513b55cf302857155f0ff0755ce43be'}
   - {seq: 2, role: markers, filename: assets/KR6r0149_002-T.markers.yaml, hash: 'sha256:b82d688a563824aa024ed3fff6e7c6912a11da62ef67d666c9b3e622f327f6dc'}
   - {seq: 3, role: markers, filename: assets/KR6r0149_003-T.markers.yaml, hash: 'sha256:c5c0a3189ce716cd0f0216429c518e0e60122131ef8bd044896dee32050fdb32'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0149_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 辯偽錄序
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0149_T_000-mulu-2
     span:
-    - front
+    - body
     - 1059
     - 1059
   label: 辯偽錄序
@@ -313,4 +313,4 @@ table_of_contents:
   label: 聖旨特建釋迦舍利靈通之塔碑文
   type: mulu
   level: 1
-hash: sha256:bb6fab5e7350cea82dad0bb436cf354f2f3541a3d8ea83b2f15b70ad72c79634
+hash: sha256:e5252c27cd1977199fbb978a9ac4f37753be94bf05b44d7ba314eb3d5938b4d3
